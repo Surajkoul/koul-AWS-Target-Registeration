@@ -14,7 +14,7 @@ read -p "Enter comma-seperated DNS names (e.g. one.ebiz.verizon.com,two.ebiz.ver
 read -p "Enter comma-seperated Ports (e.g. 6201,6202) 👉: " PORT_LIST
 
 # Convert comma-seperated strings into arrays
-IFS=',' read -r -a DNS_ARRAY <<< "$DNS_LIST"
+IFS=',' read -r -a DNS_ARRAY <<< "$DNS_LIST" # IFS is Internal Field Separator, here reads input into variables, -r prevents backlash escaping, -a DNS_ARRAY -> tells read to store the split values into an array named DNS_ARRAY, and DNS_LIST feeds the ontent as input to read
 IFS=',' read -r -a PORT_ARRAY <<< "$PORT_LIST"
 
 echo "Using AWS Region: $AWS_REGION"
