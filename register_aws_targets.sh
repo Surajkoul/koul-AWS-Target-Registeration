@@ -5,12 +5,12 @@ set -euo pipefail
 # --- Export respective proxy ----
 export http_proxy=http://proxy.example.com:80
 export https_proxy=http://poxy.example.com:80
-export NO_PROXY=169.254.169.254
+export NO_PROXY=169.254.XXX.XXX
 
 # --- Prompt user for inputs ----
 read -p "Enter AWS Region 👉: " AWS_REGION
 read -p "Enter Target Group ARN 👉: " TARGET_GROUP_ARN
-read -p "Enter comma-seperated DNS names (e.g. one.ebiz.verizon.com,two.ebiz.verizon.com) 👉: " DNS_LIST
+read -p "Enter comma-seperated DNS names (e.g. one.abc.example.com,two.abc.example.com) 👉: " DNS_LIST
 read -p "Enter comma-seperated Ports (e.g. 6201,6202) 👉: " PORT_LIST
 
 # Convert comma-seperated strings into arrays
